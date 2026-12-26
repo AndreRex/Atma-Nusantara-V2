@@ -83,30 +83,39 @@
   gap: 6px;
 }
 
-.form-group label {
+.form-group label,
+.form-group label.form-label {
   font-size: 0.74rem;
   font-weight: 600;
   color: #374151;
+  margin-bottom: 0;
 }
 
 .form-group input,
 .form-group select,
-.form-group textarea {
+.form-group textarea,
+.form-group .form-control,
+.form-group .form-select {
   width: 100%;
   background-color: #ffffff;
+  background-image: none;
   border: 1px solid #d1d5db;
   border-radius: 6px;
   padding: 10px 14px;
   font-family: inherit;
   font-size: 0.8rem;
+  line-height: 1.5;
   color: #111111;
   outline: none;
+  box-shadow: none;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .form-group input:focus,
 .form-group select:focus,
-.form-group textarea:focus {
+.form-group textarea:focus,
+.form-group .form-control:focus,
+.form-group .form-select:focus {
   border-color: #111111;
   box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.06);
 }
@@ -121,12 +130,21 @@
   width: 100%;
 }
 
-.select-wrapper select {
+.select-wrapper select,
+.select-wrapper select.form-select {
+  display: inline-block;
   appearance: none;
   -webkit-appearance: none;
   -moz-appearance: none;
-  padding-right: 38px;
+  --bs-form-select-bg-img: none;
+  background-image: none;
+  padding: 10px 38px 10px 14px;
+  height: auto;
   cursor: pointer;
+}
+
+.select-wrapper select::picker-icon {
+  display: none;
 }
 
 .select-wrapper select:invalid {

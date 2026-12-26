@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact &amp; Partnerships - Atma Nusantara</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/global.css?v=1.2">
     <link rel="stylesheet" href="assets/css/contact-partnership.css">
     <link rel="icon" type="image/png" href="assets/icon/logo.png">
@@ -84,26 +85,26 @@
         <form action="#" method="post" class="inquiry-form">
           <div class="form-row-two">
             <div class="form-group">
-              <label for="fullname">Full Name / Business Name</label>
-              <input type="text" id="fullname" name="fullname" placeholder="Jane or Val Homestay" required />
+              <label for="fullname" class="form-label">Full Name / Business Name</label>
+              <input type="text" id="fullname" name="fullname" class="form-control" placeholder="Jane or Val Homestay" required />
             </div>
 
             <div class="form-group">
-              <label for="phone">Phone Number</label>
-              <input type="tel" id="phone" name="phone" placeholder="08..." required />
+              <label for="phone" class="form-label">Phone Number</label>
+              <input type="tel" id="phone" name="phone" class="form-control" placeholder="08..." required />
             </div>
           </div>
 
           <div class="form-group">
-            <label for="email">Email address</label>
-            <input type="email" id="email" name="email" placeholder="youremail@atmanusantara.ac.id" required />
+            <label for="email" class="form-label">Email address</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="youremail@atmanusantara.ac.id" required />
           </div>
 
           <!-- Kolom Requirements diubah menjadi Dropdown Select sesuai gambar terbaru -->
           <div class="form-group">
-            <label for="requirements">Requirements</label>
+            <label for="requirements" class="form-label">Requirements</label>
             <div class="select-wrapper">
-              <select id="requirements" name="requirements" required>
+              <select id="requirements" name="requirements" class="form-select" required>
                 <option value="" disabled selected>Your requirements</option>
                 <option value="lodging">Lodging &amp; Homestay Partnership</option>
                 <option value="tour-guide">Tour Agent &amp; Guide Partnership</option>
@@ -114,8 +115,8 @@
           </div>
 
           <div class="form-group">
-            <label for="description">Description</label>
-            <textarea id="description" name="description" rows="5" placeholder="Enter your question or description"></textarea>
+            <label for="description" class="form-label">Description</label>
+            <textarea id="description" name="description" class="form-control" rows="5" placeholder="Enter your question or description"></textarea>
           </div>
 
           <div class="form-actions">
@@ -183,6 +184,8 @@
       </div>
     </div>
   </footer>
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="assets/js/mobile-nav.js?v=1.2"></script>
 </body>
 </html>
