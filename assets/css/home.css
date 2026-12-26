@@ -65,6 +65,7 @@
   border-radius: 50px;
   text-decoration: none;
   font-size: 18px;
+  line-height: 1.5;
   border: 1px solid rgba(255, 255, 255, 0.2);
   transition: background 0.3s ease, transform 0.2s ease;
 }
@@ -72,6 +73,24 @@
 .main-btn-explore:hover,
 .btn-explore:hover {
   background: #2a2a2a;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.main-btn-explore.star-border {
+  display: inline-flex;
+  border: 0;
+  border-radius: var(--star-border-radius, 50px);
+  background: var(--star-border-surface, #111111);
+  color: var(--star-border-text, #ffffff);
+  font-weight: 400;
+  line-height: 1.5;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.main-btn-explore.star-border:hover {
+  background: #1c1c1c;
+  color: #ffffff;
   transform: translateY(-2px);
 }
 
