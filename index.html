@@ -8,7 +8,6 @@
     <!-- Bootstrap 5.3.3 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/global.css?v=1.2">
-    <link rel="stylesheet" href="assets/css/star-border.css">
     <link rel="stylesheet" href="assets/css/home.css">
     <!-- FontAwesome untuk ikon media sosial -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -110,17 +109,69 @@
     <section class="stats-section">
         <div class="stats-container">
             <div class="stat-card">
-                <h3>100+ Destination</h3>
+                <h3>
+                    <span
+                      class="count-up-text"
+                      data-count-up
+                      data-count-from="0"
+                      data-count-to="100"
+                      data-count-mode="type"
+                      data-count-easing="easeOut"
+                      data-count-format="standard"
+                      data-count-separator=","
+                      data-count-prefix=""
+                      data-count-suffix="+"
+                      data-count-direction="up"
+                      data-count-duration="1.7"
+                      data-count-delay="0.25"
+                      data-count-trigger="view"
+                      data-count-threshold="0.6"
+                      data-count-root-margin="0px 0px -40px 0px"
+                      data-count-replay-on-hover="false"
+                    >100+</span>
+                    <span class="stat-label">Destination</span>
+                </h3>
                 <p>Curated tourist destinations</p>
             </div>
             <hr>
             <div class="stat-card">
-                <h3>120+ Local Partners</h3>
+                <h3>
+                    <span
+                      class="count-up-text"
+                      data-count-up
+                      data-count-from="0"
+                      data-count-to="120"
+                      data-count-mode="type"
+                      data-count-easing="easeOut"
+                      data-count-format="standard"
+                      data-count-separator=","
+                      data-count-prefix=""
+                      data-count-suffix="+"
+                      data-count-direction="up"
+                      data-count-duration="1.7"
+                      data-count-delay="0.25"
+                      data-count-trigger="view"
+                      data-count-threshold="0.6"
+                      data-count-root-margin="0px 0px -40px 0px"
+                      data-count-replay-on-hover="false"
+                    >120+</span>
+                    <span class="stat-label">Local Partners</span>
+                </h3>
                 <p>UMKM, Homestays &amp; Guides</p>
             </div>
             <hr>
             <div class="stat-card">
-                <h3>24/7 Travel Info</h3>
+                <h3>
+                    <span
+                      class="typewriter-text"
+                      data-typewriter
+                      data-type-text="24/7 Travel Info"
+                      data-type-speed="95"
+                      data-type-delay="0.25"
+                      data-type-threshold="0.6"
+                      data-type-root-margin="0px 0px -40px 0px"
+                    >24/7 Travel Info</span>
+                </h3>
                 <p>Routes, weather &amp; ticket prices</p>
             </div>
         </div>
@@ -165,36 +216,136 @@
     <section class="comments-section">
         <div class="container">
             <h2 class="section-title">Comment</h2>
-            <div class="comments-grid">
-                <div class="comment-card">
-                    <p class="comment-text">"The route guide and tips for chasing the 'golden sunrise' at Bromo are highly accurate and helpful. The storytelling style is interactive, cinematic, and keeps you wanting more!"</p>
-                    <div class="comment-user">
-                        <img src="assets/user/Jhonny.jpg" alt="User Avatar">
-                        <div>
-                            <h5>Jhonny L.</h5>
-                            <span>Backpacker &amp; Blogger</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="comment-card">
-                    <p class="comment-text">"This journal captures the magic of dawn at Holbung Hill so vividly. The description of the morning mist makes me feel as though I am standing right there, taking in the view of Lake Toba."</p>
-                    <div class="comment-user">
-                        <img src="assets/user/Vallery.jpg" alt="User Avatar">
-                        <div>
-                            <h5>Vallery S.</h5>
-                            <span>Travel Photographer</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="comment-card">
-                    <p class="comment-text">"Reading a travelogue about a mystical experience at Borobudur at dawn offers a unique sense of tranquility. The recommendations for photographic vantage points are highly useful for readers."</p>
-                    <div class="comment-user">
-                        <img src="assets/user/Mike.jpg" alt="User Avatar">
-                        <div>
-                            <h5>Mike S.</h5>
-                            <span>Solo Traveler</span>
-                        </div>
-                    </div>
+            <div
+              class="logoloop logoloop--horizontal comments-loop"
+              data-logo-loop
+              data-loop-speed="45"
+              data-loop-direction="left"
+              data-loop-gap="20"
+              data-loop-pause-on-hover="false"
+              data-loop-pause-on-hold="true"
+              data-loop-fade-out="true"
+              data-loop-fade-out-width="0.08"
+              data-loop-draggable="true"
+              data-loop-intro="false"
+              role="region"
+              aria-label="Traveler comments"
+            >
+                <div class="logoloop__track">
+                    <ul class="logoloop__list" role="list">
+                        <li class="logoloop__item" role="listitem">
+                            <div class="logoloop__content">
+                                <div class="comment-card">
+                                    <p class="comment-text">"The route guide and tips for chasing the 'golden sunrise' at Bromo are highly accurate and helpful. The storytelling style is interactive, cinematic, and keeps you wanting more!"</p>
+                                    <div class="comment-user">
+                                        <img src="assets/user/Jhonny.jpg" alt="Jhonny L.">
+                                        <div>
+                                            <h5>Jhonny L.</h5>
+                                            <span>Backpacker &amp; Blogger</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="logoloop__item" role="listitem">
+                            <div class="logoloop__content">
+                                <div class="comment-card">
+                                    <p class="comment-text">"This journal captures the magic of dawn at Holbung Hill so vividly. The description of the morning mist makes me feel as though I am standing right there, taking in the view of Lake Toba."</p>
+                                    <div class="comment-user">
+                                        <img src="assets/user/Vallery.jpg" alt="Vallery S.">
+                                        <div>
+                                            <h5>Vallery S.</h5>
+                                            <span>Travel Photographer</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="logoloop__item" role="listitem">
+                            <div class="logoloop__content">
+                                <div class="comment-card">
+                                    <p class="comment-text">"Reading a travelogue about a mystical experience at Borobudur at dawn offers a unique sense of tranquility. The recommendations for photographic vantage points are highly useful for readers."</p>
+                                    <div class="comment-user">
+                                        <img src="assets/user/Mike.jpg" alt="Mike S.">
+                                        <div>
+                                            <h5>Mike S.</h5>
+                                            <span>Solo Traveler</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="logoloop__item" role="listitem">
+                            <div class="logoloop__content">
+                                <div class="comment-card">
+                                    <p class="comment-text">"The Raja Ampat snorkeling guide saved us so much planning time. Local homestay picks and tide windows made every morning out on the reef unforgettable."</p>
+                                    <div class="comment-user">
+                                        <span class="comment-avatar-initials" style="background-color: #1f4e5f;" aria-hidden="true">RP</span>
+                                        <div>
+                                            <h5>Raka P.</h5>
+                                            <span>Dive Enthusiast</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="logoloop__item" role="listitem">
+                            <div class="logoloop__content">
+                                <div class="comment-card">
+                                    <p class="comment-text">"Hiking Kawah Ijen for the blue fire sounded intimidating until we read the prep notes here. Every packing tip and trail checkpoint was spot on."</p>
+                                    <div class="comment-user">
+                                        <span class="comment-avatar-initials" style="background-color: #2d3a4b;" aria-hidden="true">AN</span>
+                                        <div>
+                                            <h5>Alya N.</h5>
+                                            <span>Nature Explorer</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="logoloop__item" role="listitem">
+                            <div class="logoloop__content">
+                                <div class="comment-card">
+                                    <p class="comment-text">"Pink Beach and the Komodo boat route breakdown helped us skip the crowds and catch the clearest afternoon light over the bay."</p>
+                                    <div class="comment-user">
+                                        <span class="comment-avatar-initials" style="background-color: #7a4434;" aria-hidden="true">DK</span>
+                                        <div>
+                                            <h5>Daniel K.</h5>
+                                            <span>Weekend Traveler</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="logoloop__item" role="listitem">
+                            <div class="logoloop__content">
+                                <div class="comment-card">
+                                    <p class="comment-text">"Loved the respectful cultural notes for Tana Toraja. Knowing local etiquette before visiting the traditional villages made our conversations with hosts so warm."</p>
+                                    <div class="comment-user">
+                                        <span class="comment-avatar-initials" style="background-color: #344e41;" aria-hidden="true">SR</span>
+                                        <div>
+                                            <h5>Siti R.</h5>
+                                            <span>Culture Seeker</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="logoloop__item" role="listitem">
+                            <div class="logoloop__content">
+                                <div class="comment-card">
+                                    <p class="comment-text">"The sunset timing tips for Uluwatu and the Kecak dance were perfect. We arrived with zero stress and caught the best ocean cliff view."</p>
+                                    <div class="comment-user">
+                                        <span class="comment-avatar-initials" style="background-color: #4a3b5c;" aria-hidden="true">NW</span>
+                                        <div>
+                                            <h5>Nadia W.</h5>
+                                            <span>Content Creator</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -293,7 +444,7 @@
     </script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="assets/js/mobile-nav.js?v=1.2"></script>
-  <script src="assets/js/star-border.js"></script>
+  <script src="assets/js/home.js"></script>
 </body>
 
 </html>
